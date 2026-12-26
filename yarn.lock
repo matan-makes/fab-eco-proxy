@@ -1205,17 +1205,17 @@
     minimatch "^3.1.2"
     strip-json-comments "^3.1.1"
 
-"@flesh-and-blood/cards@^7.3.28":
-  version "7.3.28"
-  resolved "https://registry.yarnpkg.com/@flesh-and-blood/cards/-/cards-7.3.28.tgz#39917c9d49a0bee2c505c2163bb7b3d05b2b7f6e"
-  integrity sha512-7O2bf68JDjf16ItrU8gNIsVhDNoaihDzEeyhXTNwOy/DPJvXLMwoLk4KjLTjaVj43mNmDKcFe+NPyKFGHvB7gA==
+"@flesh-and-blood/cards@^7.3.31":
+  version "7.3.31"
+  resolved "https://registry.yarnpkg.com/@flesh-and-blood/cards/-/cards-7.3.31.tgz#6d72906ef98bffef4e3b106095ca1c5d7c3985c5"
+  integrity sha512-JI6blCyNHb2ZjUHrvpDQFz+6Oi2Mbx88uwmUegDaHlchbiciiyYCINXk8BIh6/OqUeAEsDq2RUgHfzrRKZZfvQ==
   dependencies:
-    "@flesh-and-blood/types" "^7.3.28"
+    "@flesh-and-blood/types" "^7.3.31"
 
-"@flesh-and-blood/types@^7.3.28":
-  version "7.3.28"
-  resolved "https://registry.yarnpkg.com/@flesh-and-blood/types/-/types-7.3.28.tgz#16d6d99cd065cd167213b98908b4045dcb9f46f9"
-  integrity sha512-mHSgsZInPCJVAIAr0DCH2Q1L7U8nE50pVY625TBlDfkIR8iVAq14ydc6VGiG+NNOxNBJi+9MNLpEqDX5Zbumzw==
+"@flesh-and-blood/types@^7.3.31":
+  version "7.3.31"
+  resolved "https://registry.yarnpkg.com/@flesh-and-blood/types/-/types-7.3.31.tgz#374e01d117c5c0b5d843d347330a230015f968ee"
+  integrity sha512-W/edhQyLWmm3DyygWvVRwFYSsNO23btoll79gkagDPdbMlsYIqGY1OuKXQdugGu0/Ovhg2Yr0CfwHPg4l8uqbQ==
 
 "@humanwhocodes/config-array@^0.11.6":
   version "0.11.7"
